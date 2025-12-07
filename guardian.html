@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guardian Information</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <h2>BELIEVERS GOD'S WAY ACACDEMY SCHOOL</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="student.html">Student Info</a></li>
+      <li><a href="guardian.html">Guardian Info</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+</header>
+
+<form id="guardianForm" action="save_guardian.php" method="POST">
+
+  <label>Guardian's Full Name</label>
+  <input type="text" id="g_fullname" name="fullname" required>
+
+  <label>Relationship to Student</label>
+  <select id="relationship" name="relationship" required>
+    <option value="">Select relationship</option>
+    <option>Father</option>
+    <option>Mother</option>
+    <option>Sibling</option>
+    <option>Relative</option>
+    <option>Other</option>
+  </select>
+
+  <label>Phone Number</label>
+  <input type="text" id="g_phone" name="phone" required>
+
+  <label>Email Address</label>
+  <input type="email" id="g_email" name="email">
+
+  <label>Occupation</label>
+  <input type="text" id="occupation" name="occupation">
+
+  <label>Residential Address</label>
+  <input type="text" id="g_address" name="address" required>
+
+  <button type="submit">Submit Guardian Info</button>
+</form>
+
+<footer>&copy; 2025 BGWA School.</footer>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
